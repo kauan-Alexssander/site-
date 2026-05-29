@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carta Romántica</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #faf0f1;
+            font-family: 'Georgia', serif;
+            color: #4a2d2d;
+            line-height: 1.8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #f5cfcf;
+            box-shadow: 0 4px 20px rgba(220, 160, 160, 0.15);
+        }
+        .decor {
+            text-align: center;
+            color: #d15252;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+        p {
+            text-align: justify;
+            font-size: 17px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="decor">♥</div>
+    <p>Mi amor, tú eres la chica más lindA PERFECTA Y MARAVILLOSA DE ESTE UNIVERSO MI AMOR, tú eres tipo el océano, me da paz. y es lindo de verse en todas las fases, así como la luna, no soy un poeta, pero doy mi máximo para poder hacerte sentir en lo mínimo especial mi amor, yo te amo demasiado, tú eres tan diferente de todas esas vagabundas que tú no tienes ni noción y espero que tú comiences a valorizarte más y veas lo mucho que tú eres especial y única para mí para mi alma y para mi vida, yo realmente solo consigo ser feliz a tu lado mi ángel y yo te amo demasiado amor yo te amo con todo mi ser yo te amo con todo mi corazón yo te amo con toda mi alma yo te amo yo te amo yo te amo.</p>
+</div>
+
+</body>
+</html>
